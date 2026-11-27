@@ -1,0 +1,42 @@
+# Build e arquivos temporários do .NET
+bin/
+obj/
+out/
+PublishProfiles/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Resultados de testes e cobertura
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# Banco de dados local SQLite
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+# VS Code (mantendo launch.json e settings.json se desejar, ignorando apenas caches)
+.vscode/*.log
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*

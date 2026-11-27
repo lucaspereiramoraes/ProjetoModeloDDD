@@ -1,0 +1,28 @@
+@model ProdutoViewModel
+
+@{
+    ViewData["Title"] = "Excluir Produto";
+}
+
+<h1>Excluir Produto</h1>
+<h4 class="text-danger">Tem certeza que deseja excluir este produto?</h4>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Nome)</dt>
+    <dd class="col-sm-10">@Model.Nome</dd>
+
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Valor)</dt>
+    <dd class="col-sm-10">@Model.Valor.ToString("C")</dd>
+
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Disponivel)</dt>
+    <dd class="col-sm-10">@(Model.Disponivel ? "Sim" : "Não")</dd>
+</dl>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="ProdutoId" />
+    <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-danger">Confirmar Exclusão</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
